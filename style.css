@@ -1,0 +1,99 @@
+*{
+    margin : 0;
+    padding : 0 ;
+    text-align:center;
+}
+.header{
+
+    justify-content: center;
+    
+    img{
+        height: 200px;
+        width :200px;
+    }
+    display: flex;
+}
+
+
+body{
+    background-color: rgb(150, 44, 44);
+    min-height: 100vh;
+}
+
+h1{
+    
+    color: pink;
+    height : 5rem;
+    line-height: 5rem;/*vertically center karne ke liye same as height(trick)*/ 
+    margin-top: 50px;
+    
+}
+
+.choice{
+    margin-top: 50px;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.choice:hover{
+    cursor:pointer;
+    
+    img:hover{
+    height: 500px;
+    width: 500px;
+}
+    
+}
+img{
+    height: 400px;
+    width: 400px;
+
+    border-radius: 100%;
+
+}
+
+
+.choices{
+    display: flex;/*saari ko ek line mein laane ke liye */
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+
+}
+
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;/*to vertically align*/
+    gap: 5rem;
+    font-size: 2rem;
+    margin-top: 3rem;
+    color: rgb(211, 193, 193);
+    
+}
+
+#paper{
+    margin-top: 100px;
+    
+}
+
+#user-score,#comp-score{
+    font-size: 4rem;
+    
+}
+
+.msg-container{
+    margin-top: 5rem;
+}
+#msg{
+    
+    background-color: rgb(177, 25, 25);
+    color: rgb(245, 191, 191);
+    font-size: 2rem;
+    display:inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
